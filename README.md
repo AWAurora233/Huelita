@@ -1,0 +1,38 @@
+# Huelita
+
+> [!CAUTION]
+> 本项目代码由AI生成
+
+> [!WARNING]
+> 本项目未完成
+
+Huelita的灵感来源于[Hazelita](https://github.com/ProjectHazelita/Hazelita)，基于 Vue 3 构建
+>关于Hazelita的大饼可以看[此处](https://forum.smart-teach.cn/d/154)
+
+## 功能
+
+[ ]带步骤的解方程
+[ ]画一些函数图像？
+
+## 许可证
+
+[MIT License](./LICENSE)
+
+## Vite Vue Starter
+
+This is a project template using [Vite](https://vitejs.dev/). It requires [Node.js](https://nodejs.org) version 20.19+ or 22.12+.
+
+To start:
+
+```sh
+npm install
+npm run dev
+
+# if using yarn:
+yarn
+yarn dev
+
+# if using pnpm:
+pnpm install
+pnpm run dev
+```
