@@ -11,9 +11,9 @@ Huelita的灵感来源于[Hazelita](https://github.com/ProjectHazelita/Hazelita)
 
 ## 功能
 
-[ ]带步骤的解方程
+[x] 带步骤的直线与圆锥曲线联立求解
 
-[ ]画一些函数图像？
+[x] 输入函数表达式并绘制函数图像
 
 ## 许可证
 
