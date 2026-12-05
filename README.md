@@ -12,11 +12,25 @@ Huelita的灵感来源于[Hazelita](https://github.com/ProjectHazelita/Hazelita)
 ## 功能
 
 [ ]带步骤的解方程
+
 [ ]画一些函数图像？
 
 ## 许可证
 
 [MIT License](./LICENSE)
+
+## 目录结构
+
+~~~
+src/
+ ├── App.vue                  # 主入口 (只负责全局状态和路由切换)
+ ├── components/
+ │    ├── AddScreen.vue       # 添加界面
+ │    └── SolveScreen.vue     # 求解界面
+ └── utils/
+      ├── mathEngine.js       # 核心数学推导引擎
+      └── drawPlot.js         # 独立 Canvas 绘图引擎
+~~~
 
 ## Vite Vue Starter
 
